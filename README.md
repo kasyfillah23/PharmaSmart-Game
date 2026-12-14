@@ -71,7 +71,7 @@ PharmaSmart-Game/
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/kasyfillah23/PharmaSmart-Game.git](https://github.com/kasyfillah23/PharmaSmart-Game.git)
+   git clone https://github.com/kasyfillah23/PharmaSmart-Game.git
    cd PharmaSmart-Game
    ```
 
